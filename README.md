@@ -1,6 +1,6 @@
 # FOR THE RUN CODE 
 
-streamlit run <file name>
+streamlit run <cv_dashboead.py>
 
 
 
