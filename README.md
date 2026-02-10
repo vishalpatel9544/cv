@@ -1,3 +1,10 @@
+# FOR THE RUN CODE 
+
+streamlit run <file name>
+
+
+
+
 # 1 . overview
 
 
